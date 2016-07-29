@@ -41,7 +41,7 @@ self.addEventListener('activate', function () {
 
 ## Adapt the settings to your needs
 
-Change the settings object according to [the API](https://github.com/gmetais/sw-delta/wiki/API).
+Change the settings object according to [the API](https://github.com/gmetais/sw-delta/wiki/API#settings).
 
 ## Add the compilation script to your package.json
 
