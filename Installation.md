@@ -9,7 +9,7 @@ You'll need to compile your own `sw-delta.js` service worker script, so that the
 
 ## Install browserify and sw-delta
 
-Get to your project's source and write:
+Get to your project's root and write:
 ```
 npm install browserify sw-delta --save-dev
 ```
@@ -17,7 +17,7 @@ npm install browserify sw-delta --save-dev
 
 ## Create your configuration file
 
-Create a file called `standalone-sw.js` in your project's source. This is the source file that will be compiled, so there's no need to make it accessible on the internet. Copy the following code inside:
+Create a file called `standalone-sw.js` in your project's source code. This is the source file that will be compiled, so there's no need to make it accessible on the internet. Copy the following code inside:
 
 ```js
 var SwDelta = require('sw-delta');
@@ -55,7 +55,7 @@ Inside `package.json`, find the `"scripts": { }` object (create it if needed) an
 
 ## Compile
 
-Now (and after each modification) to your settings. Get to your project's source and write:
+Now (and after each modification) to your settings. Get to your project's root and write:
 ```
 npm run sw-delta-compile
 ```
